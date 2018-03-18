@@ -1,4 +1,4 @@
-# CheckboxComponent.js
+# CheckBoxComponent.js
 
 <p>
 The check-box component will give us a <code>boolean</code> control variable that holds the state of the implementing component.  We can use this anywhere we need user driven control or verification for some task. For example, if a user wishes to make their latest accomplishment public, we provide the check-box component as a means of telling the application to do so.
