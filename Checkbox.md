@@ -17,6 +17,6 @@ The check-box component will give us a <code>boolean</code> control variable tha
 
 <p> 
 
-    <<CheckBox> label={checkBoxLabel} </CheckBox>
+    <CheckBox> label={checkBoxLabel} </CheckBox>
 
 </p>
