@@ -15,8 +15,5 @@ The check-box component will give us a <code>boolean</code> control variable tha
 
 <p>Finally we insert our check-box into the div we wish to use it in.</p>
 
-<p> 
+<code>\<CheckBox\>label={checkBoxLabel}\</CheckBox\></code>
 
-    <CheckBox> label={checkBoxLabel} </CheckBox>
-
-</p>
